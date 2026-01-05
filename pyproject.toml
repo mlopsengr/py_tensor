@@ -1,0 +1,11 @@
+[tool.poetry]
+name = "tensor"
+version = "0.1.1"
+description = ""
+authors = ["Tobi John"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+torch = "^2.2.0"
+torchvision = "^0.17.0"
+rich = "^13.7.0"

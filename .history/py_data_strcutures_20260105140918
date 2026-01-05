@@ -1,0 +1,90 @@
+Python built-in data structures
+
+1. Lists:
+    - Ordered, mutable sequences of elements
+    - Syntax `my_list = [1, 2, 3, 'abc']`
+
+2. Tuples:
+    - Ordered, `immutable` sequences of elements
+    - Syntax: `my_tuple` = (1, 2, 3, 'abc')
+
+3. Sets:
+    - Unordered collections of unique elements
+    - `Elements in a set are immutable` but the `set object itself is mutable`. The set can be cleared
+    - Sets are unindexed, but you can loop through them.
+    - Syntax: `my_set = {1, 2, 3, 'abc'}
+
+4. Dictionaries:
+    - Unordered collections of key-value pairs.
+    - Syntax: `my_dict = {'name': 'John', 'age':25, 'key3': 'value3'}`
+
+5. Strings:
+    - Immutable sequences of characters.
+    - Syntax: `my_string = "Hello, World!"
+
+ 
+6. Arrays(From `array` module):
+    - Homogeneous, fixed-size sequences.
+    - Requires importing the `array` module.
+    - Like lists, but can only store elements of the same type (homogeneous).
+    - Syntax: `my_array = array('i', [1,2,3,4])`
+
+7. Queues(from `queue` module):
+    - First-in, First-out (FIFO) data structures.
+    - Implements queues with thread-safe semantics.
+    - Requires importing the `queue` module.
+
+8. Stacks:
+    - Collections with Last-In-First-Out (LIFO) order
+    - Can be implemented using lists.
+    - Syntax: `my_stack` = []`
+
+9. Linked Lists:
+    - Linear data structures with nodes containing data and references to 
+    the next node.
+    - Can be implemented using classes and pointers.
+
+10. Heaps(from the `heapq` module):
+    - Birnary heaps for priority queue implementation.
+    - Requires importing the `heapq` module.
+
+11. Doubly Linked Lists:
+    - Similar to linked lists but with nodes containing references to both
+    the next and previous nodes.
+
+12. Trees:
+    - Hierarchical data structues with nodes having parent-child relationships.
+    - Common types include binary trees and search trees.
+
+13. Graphs:
+    - Representation of networks with nodes and edges.
+
+14. Hash Tables:
+    - Data structures that use hash functions to map keys to values.
+
+15. Named Tuples (from `collections` module):
+    - Immutable data structures with named fields.
+    - Requires importing the collections module.
+
+Choosing the right data structure depends on the requirements and characteristics
+of the data you're working with.
+
+
+## Parameters vs Arguments
+- A **parameter** is a variable in the declaration of a function.
+- An **Argument** is the actual value of this variable that gets passed to function
+
+def my_function(this_is_a_parameter):
+    return this_is_a_parameter
+
+argument = 3
+my_function(argument)
+
+
+
+
+meditiation is the act of reasoning through scriptures on the way forward
+in ones endeavours
+for solutions to problems.
+
+conscuously create separation seasons
